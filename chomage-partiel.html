@@ -97,7 +97,7 @@
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "datePublished": "2026-08-30",
-  "dateModified": "2026-10-31",
+  "dateModified": "2026-11-27",
   "name": "Simulateur d'indemnité de chômage partiel (activité partielle)",
   "description": "Calculez votre indemnité d'activité partielle (chômage partiel) : 60% du taux horaire brut, plancher SMIC, estimation nette. Gratuit, calcul instantané.",
   "url": "https://messimulateursrh.fr/chomage-partiel",
@@ -217,6 +217,8 @@
 
   <div class="quick-answer"><strong>En bref :</strong> 60% de votre taux horaire brut habituel (dans la limite de 4,5×SMIC), avec un plancher au SMIC net horaire. Ce simulateur couvre le volet salarié uniquement, pas l'allocation versée à l'employeur.</div>
 
+  <div class="notice"><strong>SMIC au 1ᵉʳ décembre 2026 :</strong> 12,51 € brut de l'heure, soit 1 897,35 € par mois pour 35 heures (décret n° 2026-1082 du 25 novembre 2026). Ce simulateur applique 12,31 € jusqu'au 30 novembre 2026, puis le nouveau montant automatiquement. <a href="ce-qui-change-1er-janvier#smic">Le détail</a></div>
+
   <div class="card">
     <div class="field">
       <label for="tauxHoraireCP">Taux horaire brut habituel</label>
@@ -262,8 +264,8 @@
 
     <h2 id="cas-particuliers">Plafond, plancher et cas particuliers</h2>
     <ul>
-      <li><strong>Plafond</strong> : la rémunération retenue est limitée à 4,5 fois le SMIC horaire (art. R5122-18). Avec le SMIC à 12,31 € de l'heure, l'indemnité horaire ne peut donc pas dépasser <strong>33,24 €</strong> brut, quel que soit votre salaire (service-public).</li>
-      <li><strong>Plancher</strong> : l'indemnité horaire ne descend pas sous <strong>9,74 €</strong>, le SMIC net horaire (service-public). C'est ce plancher qui joue dans le premier exemple ci-dessus.</li>
+      <li><strong>Plafond</strong> : la rémunération retenue est limitée à 4,5 fois le SMIC horaire (art. R5122-18). Avec le SMIC à 12,51 € de l'heure à compter du 1ᵉʳ décembre 2026 (décret n° 2026-1082 du 25 novembre 2026), l'indemnité horaire ne peut donc pas dépasser <strong>33,78 €</strong> brut, quel que soit votre salaire (33,24 € jusqu'au 30 novembre, avec un SMIC à 12,31 €).</li>
+      <li><strong>Plancher</strong> : l'indemnité horaire ne descend pas sous <strong>9,74 €</strong>, le SMIC net horaire (service-public) ; ce plancher est celui en vigueur avant le 1ᵉʳ décembre 2026, le simulateur le conserve tant que le nouveau montant n'est pas publié. C'est ce plancher qui joue dans le premier exemple ci-dessus.</li>
       <li><strong>Jamais plus que votre salaire net habituel</strong> : l'indemnité nette versée par l'employeur ne peut pas dépasser votre rémunération nette horaire habituelle (art. R5122-18).</li>
       <li><strong>Apprentis et contrats de professionnalisation payés moins que le SMIC</strong> : l'indemnité horaire correspond au pourcentage du SMIC (ou du minimum conventionnel) qui leur est applicable (service-public), sans dépasser leur rémunération nette habituelle (art. R5122-18). Ce simulateur ne traite pas ce cas : il appliquerait à tort le plancher du SMIC net. Le montant de base se vérifie avec le <a href="salaire-apprenti">simulateur de salaire apprenti</a> ou celui du <a href="salaire-contrat-professionnalisation">contrat de professionnalisation</a>.</li>
       <li><strong>Formation pendant les heures chômées</strong> : l'indemnité passe à 100 % de la rémunération nette antérieure (art. R5122-18).</li>
