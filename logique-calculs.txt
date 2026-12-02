@@ -63,7 +63,7 @@ PASS_MENSUEL: 4005,
 PLAFOND_EXO_SOCIALE_RC: 2 * 48060,   // 96 120 €
 PLAFOND_EXO_FISCALE_RC: 6 * 48060,   // 288 360 €
 PLAFOND_EXO_FISCALE_RETRAITE: 5 * 48060,   // 240 300 € — plafond spécifique mise à la retraite, distinct du licenciement (6×PASS)
-SMIC_BRUT_MENSUEL: 1867,
+SMIC_BRUT_MENSUEL: 1897,
 SEUIL_EXO_APPRENTI_AVANT_MARS2025: 0.79,   // % du SMIC, contrats conclus avant le 1er mars 2025 (avant décret n° 2025-290)
 SEUIL_EXO_APPRENTI_APRES_MARS2025: 0.50,   // % du SMIC, contrats conclus à partir du 1er mars 2025 (décret n° 2025-290 du 28/03/2025, LFSS 2025 art. 23)
 ARE_PARTIE_FIXE_JOUR: 13.18,
@@ -110,8 +110,8 @@ CONGE_NAISSANCE_TAUX_MOIS2: 0.60,
 // (ameli.fr, page « Congé supplémentaire de naissance : indemnités journalières », maj 27/08/2026 : max 72,81 €/j puis 62,41 €/j).
 // Le salaire de référence étant net, c'est ce plafond net qui s'applique (correction du 19/10/2026 : 4 005 était appliqué au net).
 CONGE_NAISSANCE_PLAFOND_NET_MENSUEL: 3163.95,
-SMIC_BRUT_HORAIRE: 12.31,
-SMIC_NET_HORAIRE: 9.74,
+SMIC_BRUT_HORAIRE: 12.51,
+SMIC_NET_HORAIRE: 9.90,   // plancher horaire de l'indemnité d'activité partielle depuis le 01/12/2026 (service-public F23503, vérifiée le 01/12/2026) ; 9,74 auparavant
 PRIME_PRECARITE_TAUX_STANDARD: 0.10,
 PRIME_PRECARITE_TAUX_REDUIT: 0.06,
 ACTIVITE_PARTIELLE_TAUX: 0.60,
@@ -155,9 +155,7 @@ CSG_CRDS_PENSION_MEDIAN: 0.074,
 CSG_CRDS_PENSION_NORMAL: 0.091,
 SECONDE_PENSION_CUMUL_INTEGRAL_PLAFOND_AN: 2403
 };
-// Décret n° 2026-1082 du 25/11/2026 (JORF du 26/11) : SMIC porté à 12,51 € l'heure, soit 1 897,35 € par mois, à compter du 1er décembre 2026.
-// Bascule automatique à cette date ; le 1er décembre, reporter ces valeurs dans BAREME_2026 et retirer ce bloc (archives/_smic_0112.py).
-if (new Date() >= new Date(2026, 11, 1)) { BAREME_2026.SMIC_BRUT_HORAIRE = 12.51; BAREME_2026.SMIC_BRUT_MENSUEL = 1897; }
+// SMIC : décret n° 2026-1082 du 25/11/2026 (12,51 € l'heure, 1 897,35 € par mois depuis le 1er décembre 2026).
 var MAINTIEN_PALIERS_ANCIENNETE = [
   { min: 1, max: 5, jours: 30 },
   { min: 6, max: 10, jours: 40 },
